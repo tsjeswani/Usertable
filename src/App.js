@@ -3,6 +3,7 @@ import { useContext } from "react";
 import { ThemeContext } from "./ThemeContext";
 import ThemeButtons from "./ThemeButtons";
 import RecipeBook from "./Recipe/RecipeBook";
+import AllUsersComponent from "./User/AllUsersComponent";
 
 
 function App() {
@@ -18,7 +19,7 @@ function App() {
 
   return (
     <div>
-     <RecipeBook></RecipeBook>
+      <AllUsersComponent></AllUsersComponent>
     </div>
   );
 }
